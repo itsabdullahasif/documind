@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     """Application settings.
 
     Values can be overridden via environment variables or a `.env` file.
+    DocuMind runs fully offline with free, local components by default --
+    no API keys required.
     """
 
     model_config = SettingsConfigDict(
@@ -17,14 +19,10 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    # Anthropic / model
-    ANTHROPIC_API_KEY: str = ""
-    MODEL: str = "claude-sonnet-4-6"
-
-    # Embeddings (local, via sentence-transformers)
+    # Embeddings (local, via sentence-transformers -- free, runs on CPU)
     EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
 
-    # Vector store
+    # Vector store (local, persisted on disk)
     CHROMA_PATH: str = "./data/chroma"
     COLLECTION_NAME: str = "documind"
 
@@ -32,9 +30,6 @@ class Settings(BaseSettings):
     TOP_K: int = 4
     CHUNK_SIZE: int = 500
     CHUNK_OVERLAP: int = 50
-
-    # Generation
-    MAX_TOKENS: int = 1024
 
     # Network
     BACKEND_URL: str = "http://localhost:8000"
