@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the main topic of the document?",
+    "expected_keywords": ["introduction", "overview", "topic"],
+    "document": "your-document.pdf"
+  },
+  {
+    "question": "Who are the authors?",
+    "expected_keywords": ["author", "by"],
+    "document": "your-document.pdf"
+  },
+  {
+    "question": "Summarize the conclusion in one sentence.",
+    "expected_keywords": ["conclusion", "summary", "result"],
+    "document": "your-document.pdf"
+  },
+  {
+    "question": "What method or approach does the document describe?",
+    "expected_keywords": ["method", "approach", "technique", "algorithm"],
+    "document": "your-document.pdf"
+  },
+  {
+    "question": "What limitations are mentioned?",
+    "expected_keywords": ["limitation", "drawback", "future work"],
+    "document": "your-document.pdf"
+  }
+]
